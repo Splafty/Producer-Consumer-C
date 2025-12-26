@@ -1,0 +1,51 @@
+===========================================================================
+Autor: Piotr Henzolt,                                    Krakow, 17.06.2023
+===========================================================================
+
+* Zawartosc:
+============
+
+Katalog Producer-Consumer-C zawiera rozwiazanie:
+---------------------------------------------------------------------------
+
+a)  Problem producenta-konsumenta z buforem cyklicznym - pamięć dzielona i
+    semafory standardu POSIX.
+    Program sklada sie z osmiu modulow: 
+    1) cw7.c                - program glowny
+    2) Producent.c          - program producenta
+    3) Konsument.c          - program konsumenta
+    4) sem_library.c (.h)   - biblioteka funkcji semaforow
+    5) shm_library.c (.h)   - biblioteka funkcji pamieci dzielonej
+    6) Producent.txt        - Plik z danymi producenta
+---------------------------------------------------------------------------
+
+* Jak uruchomic programy:
+=========================
+---------------------------------------------------------------------------
+Katalog zawiera program Makefile do kompilacji, linkowania
+i uruchamiania powyzszych programow, a takze czyszczenia katalogu.
+
+-> Aby skompilowac wszystkie programy, nalezy wykonac komende:
+       make all         (domyslne zachowanie)
+
+-> Aby skompilowac programy z uzyciem biblioteki static, nalezy wykonac:
+       make static  
+
+-> Aby uruchomic programy z uzyciem biblioteki static, nalezy wykonac:
+       make run-static
+
+-> Aby skompilowac programy z uzyciem biblioteki shared, nalezy wykonac:
+       make shared  
+
+-> Aby uruchomic programy z uzyciem biblioteki shared, nalezy wykonac:
+       make run-shared
+
+-> Aby wyczyscic zawartosc katalogu (usunac zbedne pliki), nalezy wykonac:
+       make clean
+---------------------------------------------------------------------------
+===========================================================================
+
+
+
+
+
